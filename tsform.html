@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <table width="900px">
+        <tr>
+            <td>
+   <form method="post" action="./img.html" >
+    <table  width="900px" style="background-color: rgb(172, 219, 221);border-radius: 4%;">
+        <tr>
+            <td>
+        <center>
+                <img style="height: 90px;border-radius: 50%;justify-content: center;align-items: center;" src="https://images.seeklogo.com/logo-png/37/2/government-of-telangana-logo-png_seeklogo-378992.png">
+                
+                <h1 style="color: rgb(44, 8, 201);"> TELANGANA STATE ROAD TRANSPORT CORPORATION</h1>
+                <h1>GENERAL BUS PASS APPLICATION</h1>
+        </center>
+                </td>
+                </tr>
+    </table>
+    <br><br>
+    <fieldset>
+
+        <legend style="background-color: rgb(19, 108, 204);color: aliceblue;">
+            APPLICANT DETAILS
+        </legend>
+        <label >Name <span style="color: rgb(213, 13, 13);">*</span></label>&nbsp;&nbsp;&nbsp;
+        <input type="text" name="fname" id="name" value=""required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label >Father's/Guardian's Name <span style="color: rgb(213, 13, 13);;">*</span></label>&nbsp;&nbsp;&nbsp;
+        <input type="text" name="fathername" id="name" value=""required><br><br>
+        <label>Date of birth<span style="color: rgb(213, 13, 13);">*</span></label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="datetime" name="date" id="date"required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label>Gender <span style="color: rgb(213, 13, 13);">*</span></label>
+        <input type="radio" name="female" value="female">Female
+        <input type="radio" name="male" value="male">Male<br><br>
+        <label>Age As on : </label>
+        <input type="number" name="number" style="width: 20px;" required>
+        <label>Year(s)</label>
+        <input type="number" name="number" style="width: 20px;"required>
+        <label>Month(s)</label>
+        <input type="number" name="number" style="width: 20px;"required>
+        <label>Day(s)</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label>Aadhaar No :</label>
+        <input type="number" name="Aadhaar" value="aadhar num" required><br><br>
+        <label>WhatsApp No<span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;
+        <input type="text" pattern="\+91[6-9][\d]{9}" name="phnum" >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label>Email id <span style="color: rgb(213, 13, 13);">*</span> :</label>
+        <input type="email" name="email"  required><br><br>
+        <label>Photo <span style="color: rgb(213, 13, 13);">*</span> :</label>
+        <input type="file" placeholder="Choose file" required>
+
+    </fieldset><br><br>
+    <fieldset>
+        <legend style="background-color: rgb(24, 127, 238);color: aliceblue;">
+            Residental Address Details
+        </legend>
+        <label>Applicant's Address <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <textarea></textarea>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label>District <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select>
+            <option disabled>---select---</option>
+            <option>hyderabad</option>
+            <option>vizag</option>
+            <option>chennai</option>
+            
+        </select>
+        <pre style="color: rgb(213, 13, 13);">
+                        (maximum Characters:20)
+                        you have<input type="number" name="num" value="20" id="num"style="width: 30px;">characters left
+        </pre>
+        <label>Mandal <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option disabled>---select---</option>
+            <option>hyderabad</option>
+            <option>vizag</option>
+            <option>chennai</option>
+            
+        </select>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <label>Village <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option disabled>---select---</option>
+            <option>hyderabad</option>
+            <option>vizag</option>
+            <option>chennai</option>
+            
+        </select><br><br>
+        <label>Pincode <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="number" pattern="{{7,8,6,9}0-9}" name="phnum" value="num">
+    </fieldset><br><br>
+    <fieldset>
+        <legend style="background-color: rgb(47, 143, 246);color: aliceblue;">
+            Pass Type Details
+        </legend>
+        <label>City <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option disabled>---select---</option>
+            <option>hyderabad</option>
+            <option>vizag</option>
+            <option>chennai</option>
+            
+        </select><br><br>
+        <label>Pass Type <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option >---select---</option>
+            <option>GREATER PASS</option>
+            <option>GENERAL ORDINARY ROUTE PASS MTLY</option>
+            <option>GENERAL METRO EXPRESS ROUTE PASS MTLY</option>
+            <option>ORDINARY PASS</option>
+            <option>METRO EXPRESS PASS</option>
+             <option>METRO DELUXE PASS</option>
+            
+        </select><br><br>
+    </fieldset><br><br>
+    <fieldset>
+        <legend style="background-color: rgb(47, 143, 246);color: aliceblue;">
+            Mode Of Payment And Pass Collection
+        </legend>
+        <label>Payment Mode <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option>--select payment Mode--</option>
+            <option>Payment at Counter</option>
+            <option>UPI Payment</option>
+            <option>Account Payment</option>
+            
+        </select><br><br>
+        <label>Pass Delivery Mode <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option>---select pass Deivery Mode---</option>
+            <option> at Counter</option>
+            
+        </select><br><br>
+        <label> Center at Which you Want to Colect Pass <span style="color: rgb(213, 13, 13);">*</span> :</label>&nbsp;&nbsp;&nbsp;&nbsp;
+        <select style="width: 200px;">
+            <option >---select---</option>
+            <option>RTC ABIDS--HYD</option>
+            <option> RTC AFZAGUNJ--HYD</option>
+            <option>RTC AIRPORT--HYD</option>
+            <option>RTC KPHB--HYD</option>
+            <option>RTC MIYAPUR--HYD</option>
+             <option>RTC SANATH NAGAR--HYD</option>
+            
+        </select><br><br>
+    </fieldset><br><br>
+    <center>
+    <img src="https://c22blog.wordpress.com/wp-content/uploads/2010/10/input-black.gif" width="80px"><br>
+    <input type="text"><br><br>
+    <button style="color:bisque;background-color: red;">Submit</button></center>
+   </form>
+   </td>
+   </tr>
+   </table>
+   </center>
+</body>
+</html>
